@@ -1,0 +1,236 @@
+body {
+  overflow-x: hidden; /* scroll fix */
+}
+
+/* Topbar */
+.topbar {
+  background: #3c0d0d;
+  color: #fff;
+  font-size: 15px;
+  padding: 20px 0;
+}
+.topbar a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  padding: 15px 0;
+}
+.navbar .nav-link {
+  color: #000;
+  font-weight: 500;
+  margin-right: 20px;
+}
+.navbar .nav-link:hover {
+  color: #a30000;
+}
+.btn-appointment {
+  border: 1px solid #a30000;
+  color: #a30000;
+  font-weight: 500;
+  padding: 8px 15px;
+}
+.btn-appointment:hover {
+  background: #a30000;
+  color: #fff;
+}
+.call-text {
+  font-weight: 600;
+  color: #a30000;
+  margin-left: 20px;
+}
+
+/* Hero */
+.hero {
+  background: url('h1_hero1.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+.hero .content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+}
+.btn-practice {
+  background: #a30000;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+}
+.btn-practice:hover {
+  background: #7a0000;
+}
+
+/* About */
+.experience-box {
+  position: absolute;
+  bottom: 15px;
+  left: 400px;
+  width: 190px;
+  height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #a70505;
+}
+
+.ab-img {
+  max-height: 850px;
+  object-fit: cover;
+}
+
+/* Practice */
+.practice-area {
+  background-color: #fdf8f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2b0d0d;
+}
+.service-box {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.service-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Quote box */
+.quote-box {
+  background: #b60000;
+  border-radius: 0 50px 0 0;
+}
+.quote-box .form-control,
+.quote-box .form-select {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+.quote-box .form-control::placeholder {
+  color: #fff;
+  opacity: 0.9;
+}
+.quote-box .form-select option {
+  color: #000;
+}
+.btn-warning {
+  background-color: #ff6d00;
+  border: none;
+  border-radius: 0;
+  font-weight: 500;
+}
+
+/* Buttons */
+.btn-danger {
+  border-radius: 0;
+}
+.btn-danger:hover {
+  background-color: #900000;
+}
+.wcu-1 {
+  color: #900000;
+}
+
+/* Testimonial */
+.testimonial {
+  position: relative;
+  background: url("section_bg1.jpg") no-repeat center center/cover;
+  height: 500px;
+  display: flex;
+  align-items: center;
+}
+.testimonial .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.testimonial-content {
+  color: #fff;
+  max-width: 600px;
+  text-align: left;
+}
+.testimonial-content h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  border-left: 4px solid #ff6600;
+  padding-left: 12px;
+}
+.client-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.client-box img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover
+}
+
+ footer {
+      background: #2b0000;
+      color: white;
+      padding: 40px 20px 20px 20px;
+    }
+    .profile-img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 3px solid red;
+      object-fit: cover;
+      margin-right: 15px;
+    }
+    .appointment-btn {
+      background: white;
+      color: red;
+      border: 1px solid red;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .appointment-btn:hover {
+      background: red;
+      color: white;
+    }
+    .social-icons a {
+      color: white;
+      margin: 0 8px;
+      font-size: 18px;
+    }
+    .bottom-bar {
+      border-top: 1px solid #444;
+      margin-top: 30px;
+      padding-top: 15px;
+      font-size: 14px;
+      color: #ccc;
+      text-align: center;
+    }
